@@ -73,6 +73,11 @@ section.content{padding:100px 0;position:relative;scroll-margin-top:76px}.head{t
 .project[hidden]{display:none}
 @media(max-width:640px){.links{box-shadow:0 18px 28px #0007;border-bottom:1px solid var(--line)}.links a{padding:7px 0}.links a:not(.pill):after{bottom:0}.actions{width:100%;justify-content:center}.actions .btn{flex:1 1 145px}.contact-panel{gap:28px}.field input,.field select,.field textarea{font-size:16px}}
 @media(hover:none){.card:hover,.project:hover,.instagram-tile:hover,.post-card:hover{transform:none}}
+
+.project{cursor:pointer}.project:focus-visible{outline:3px solid #8ed7ff;outline-offset:4px}.project-more{display:inline-block;margin-top:13px;color:#a9dfff;font-size:.78rem;font-weight:700}
+.project-modal{display:none;position:fixed;inset:0;z-index:60;align-items:center;justify-content:center;padding:22px}.project-modal.open{display:flex}.project-modal-backdrop{position:absolute;inset:0;background:rgba(2,5,17,.84);backdrop-filter:blur(12px)}.project-dialog{position:relative;z-index:1;width:min(820px,100%);max-height:min(88vh,900px);overflow:auto;padding:clamp(24px,5vw,46px);border:1px solid #9a9cff66;border-radius:25px;background:radial-gradient(ellipse at 100% 0%,#805fff2b,transparent 42%),linear-gradient(145deg,#111b3b,#070c20);box-shadow:0 28px 100px #000b}.project-modal-close{position:absolute;right:18px;top:14px;width:42px;height:42px;border:1px solid var(--line);border-radius:50%;background:#111b3b;color:white;font-size:1.7rem;cursor:pointer}.project-modal-kicker,.project-detail-grid article>span,.project-deliverables span{font-size:.68rem;letter-spacing:.16em;color:#bca7ff;font-weight:700}.project-dialog h2{max-width:650px;margin:12px 48px 12px 0;font:800 clamp(1.8rem,4vw,2.7rem)/1.1 Manrope;letter-spacing:-.05em}.project-modal-summary{max-width:670px;color:#c1cbe5;font-size:1rem}.project-detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin-top:27px}.project-detail-grid article{padding:19px;border:1px solid var(--line);border-radius:15px;background:#080f27b8}.project-detail-grid h3,.project-deliverables h3{font:700 1rem Manrope;margin:8px 0}.project-detail-grid p,.project-detail-grid li,.project-deliverables p{font-size:.86rem;color:var(--muted)}.project-detail-grid ul{padding-left:18px;margin:8px 0 0}.project-detail-grid li+li{margin-top:5px}.project-deliverables{display:grid;grid-template-columns:.7fr 1.3fr;gap:18px;align-items:start;margin-top:14px;padding:20px;border:1px solid #8b7bff44;border-radius:15px;background:#8c70ff0c}.project-deliverables p{margin:4px 0}.project-modal-note{margin:20px 0 0;padding-top:16px;border-top:1px solid var(--line);font-size:.76rem;color:#8998bd}
+@media(max-width:640px){.project-modal{padding:10px}.project-dialog{max-height:92vh;padding:25px 18px;border-radius:19px}.project-detail-grid{grid-template-columns:1fr}.project-deliverables{grid-template-columns:1fr;gap:4px}.project-modal-close{right:12px;top:10px}}
+
 </style>
 </head>
 <body>
@@ -93,9 +98,26 @@ section.content{padding:100px 0;position:relative;scroll-margin-top:76px}.head{t
 <article class="solution"><div class="num">02</div><div class="eyebrow">Maintain</div><h3>Manage Your Presence</h3><p>Keep your digital foundation organised with renewal assistance, website updates and technical care.</p><a href="#contact" data-service="Domain, Hosting & Website Management">Discuss maintenance ↗</a></article>
 <article class="solution"><div class="num">03</div><div class="eyebrow">Grow</div><h3>Grow Your Brand</h3><p>Bring your brand to life through creative design, content planning and digital promotional support.</p><a href="#contact" data-service="Digital Marketing & Brand Growth">Discuss brand growth ↗</a></article></div></div></section>
 <section class="content" id="portfolio"><div class="container"><div class="head"><div class="eyebrow">Selected directions</div><h2>Ideas in <span class="gradient">the making.</span></h2><p>A mix of creative explorations and concept directions. These are illustrative concepts, not client case studies.</p></div><div class="filters"><button class="filter active" data-filter="all">All concepts</button><button class="filter" data-filter="web">Web experiences</button><button class="filter" data-filter="brand">Branding</button><button class="filter" data-filter="marketing">Marketing</button></div><div class="projects">
-<article class="project" data-kind="web"><div class="art"><span>WEB / 01</span></div><div class="project-info"><small>Website concept</small><h3>Business Digital Presence</h3><p>A polished website direction for a modern service business.</p></div></article>
-<article class="project" data-kind="brand"><div class="art"><span>BRAND / 02</span></div><div class="project-info"><small>Brand identity concept</small><h3>Product Identity System</h3><p>A cohesive visual direction for a growing consumer brand.</p></div></article>
-<article class="project" data-kind="marketing"><div class="art"><span>GROW / 03</span></div><div class="project-info"><small>Marketing concept</small><h3>Social Campaign Creative</h3><p>A coordinated promotional look for a social-first campaign.</p></div></article></div></div></section>
+<article class="project" data-kind="web" data-project="website" tabindex="0" role="button" aria-haspopup="dialog" aria-label="View details for Business Digital Presence website concept"><div class="art"><span>WEB / 01</span></div><div class="project-info"><small>Website concept</small><h3>Business Digital Presence</h3><p>A polished website direction for a modern service business.</p><span class="project-more">Explore concept details ↗</span></div></article>
+<article class="project" data-kind="brand" data-project="brand" tabindex="0" role="button" aria-haspopup="dialog" aria-label="View details for Product Identity System brand concept"><div class="art"><span>BRAND / 02</span></div><div class="project-info"><small>Brand identity concept</small><h3>Product Identity System</h3><p>A cohesive visual direction for a growing consumer brand.</p><span class="project-more">Explore concept details ↗</span></div></article>
+<article class="project" data-kind="marketing" data-project="marketing" tabindex="0" role="button" aria-haspopup="dialog" aria-label="View details for Social Campaign Creative marketing concept"><div class="art"><span>GROW / 03</span></div><div class="project-info"><small>Marketing concept</small><h3>Social Campaign Creative</h3><p>A coordinated promotional look for a social-first campaign.</p><span class="project-more">Explore concept details ↗</span></div></article></div></div>
+<div class="project-modal" id="project-modal" aria-hidden="true">
+ <div class="project-modal-backdrop" data-modal-close></div>
+ <section class="project-dialog" role="dialog" aria-modal="true" aria-labelledby="project-modal-title" aria-describedby="project-modal-summary" tabindex="-1">
+  <button class="project-modal-close" type="button" aria-label="Close project details" data-modal-close>×</button>
+  <div class="project-modal-kicker" id="project-modal-kicker">CONCEPT / 01</div>
+  <h2 id="project-modal-title">Business Digital Presence</h2>
+  <p class="project-modal-summary" id="project-modal-summary"></p>
+  <div class="project-detail-grid">
+   <article><span>01 / OBJECTIVE</span><h3>Project goal</h3><p id="project-objective"></p></article>
+   <article><span>02 / DIRECTION</span><h3>Creative direction</h3><p id="project-direction"></p></article>
+   <article><span>03 / DESIGN SYSTEM</span><h3>Key elements</h3><ul id="project-elements"></ul></article>
+   <article><span>04 / OUTCOME</span><h3>Intended impact</h3><p id="project-impact"></p></article>
+  </div>
+  <div class="project-deliverables"><div><span>CONCEPT SCOPE</span><h3>Potential deliverables</h3></div><p id="project-deliverables"></p></div>
+  <p class="project-modal-note">This is an illustrative concept direction created to demonstrate creative thinking and design capability. It is not presented as a commissioned client project.</p>
+ </section>
+</div></section>
 <section class="content" id="instagram-portfolio"><div class="container"><div class="head"><div class="eyebrow">Follow our creative journey</div><h2>Creativity beyond the <span class="gradient">grid.</span></h2><p>Discover brand visuals, product promotions and creative projects on Instagram.</p></div><div class="instagram-panel"><div class="instagram-copy"><div class="instagram-symbol">◎</div><div><div class="eyebrow">COREASTRA ON INSTAGRAM</div><h3>Ideas, visuals &amp; brand stories.</h3><p>Explore our creative work and behind-the-scenes updates on Instagram. Our portfolio is growing—follow along as new projects take shape.</p><a class="btn primary" href="https://instagram.com/coregraphix.in" target="_blank" rel="noopener">Explore Instagram Portfolio ↗</a></div></div><div class="instagram-featured" aria-label="Featured Instagram posts">
 <a class="instagram-post post-card post-card-01" href="https://www.instagram.com/reel/DadHTkktRcE/" target="_blank" rel="noopener" aria-label="Open Reel on Instagram"><div class="post-card-top"><span class="post-label">FEATURED REEL</span><span class="post-number">01</span></div><div class="post-card-art"><img src="assets/reel.png" alt="CoreGraphix promotional reel cover"><span class="post-type">Reel</span></div><div class="post-card-bottom"><strong>Watch the featured reel</strong><span>Open on Instagram ↗</span></div></a>
 <a class="instagram-post post-card post-card-02" href="https://www.instagram.com/p/DYzZcBfjYxH/" target="_blank" rel="noopener" aria-label="Open Creative post on Instagram"><div class="post-card-top"><span class="post-label">FEATURED POST</span><span class="post-number">02</span></div><div class="post-card-art"><img src="assets/stall.png" alt="Vasundhara Creations invitation design"><span class="post-type">Creative post</span></div><div class="post-card-bottom"><strong>Explore this featured post</strong><span>Open on Instagram ↗</span></div></a>
@@ -160,6 +182,43 @@ section.content{padding:100px 0;position:relative;scroll-margin-top:76px}.head{t
    observedSections.forEach(function(section){navObserver.observe(section);});
  }
  if(year) year.textContent=new Date().getFullYear();
+
+ const projectDetails={
+  website:{kicker:'WEB / 01 · WEBSITE CONCEPT',title:'Business Digital Presence',summary:'A polished digital home for a modern service business—designed to communicate trust, explain services clearly and turn visitors into meaningful enquiries.',objective:'Create a professional first impression and make it easy for potential customers to understand what the business offers, who it serves and how to get in touch.',direction:'A clean, contemporary interface with confident typography, generous spacing and a focused colour palette. The experience balances a strong opening section with clear information and direct calls to action.',elements:['A distinctive hero section with a clear value proposition','Structured service and capability sections','About, credibility and project showcase areas','Prominent enquiry form and contact pathways','Responsive layouts for mobile, tablet and desktop','Consistent buttons, typography, spacing and visual hierarchy'],impact:'Help visitors navigate information quickly, build confidence in the business and take the next step—whether that is requesting a quote, booking a conversation or sending an enquiry.',deliverables:'Website sitemap and page structure · Homepage visual direction · Responsive page layouts · UI components and interaction states · Contact and enquiry journey'},
+  brand:{kicker:'BRAND / 02 · BRAND IDENTITY CONCEPT',title:'Product Identity System',summary:'A cohesive visual language for a growing consumer product—built to make the product recognisable and keep its presentation consistent across packaging and digital touchpoints.',objective:'Develop a memorable and flexible identity that communicates the product personality, stands out in a busy marketplace and can grow with a product range.',direction:'A distinctive logo direction supported by a considered colour palette, typography, graphic motifs and a clear hierarchy for product information. The system is designed to feel consistent without making every product look identical.',elements:['Primary logo and supporting brand mark direction','Colour palette and typography pairing','Packaging label and product presentation concepts','Social media post and launch creative templates','Visual rules for layout, imagery and brand consistency','Adaptable design language for future product variants'],impact:'Create a recognisable product presence, improve consistency between packaging and online promotion, and give the brand a stronger foundation for future launches.',deliverables:'Logo exploration · Colour and typography guide · Packaging or label mock-up direction · Social media creative templates · Basic brand usage guide'},
+  marketing:{kicker:'GROW / 03 · MARKETING CONCEPT',title:'Social Campaign Creative',summary:'A coordinated promotional direction for a social-first campaign—bringing individual posts together into one recognisable story that captures attention and encourages action.',objective:'Plan a campaign that communicates one clear message across multiple social posts while keeping the brand recognisable and the audience focused on a next step.',direction:'A campaign theme with a consistent visual system, strong headline hierarchy, purposeful imagery and platform-friendly layouts. Each creative has its own role while remaining part of the same campaign family.',elements:['Campaign theme, message and creative hook','Launch announcement and awareness post direction','Product or service highlight creatives','Offer, reminder or engagement post variations','Consistent colours, typography and graphic elements','Clear calls to action and social-ready formats'],impact:'Make campaign communication easier to recognise, create a more consistent feed presence and guide viewers from awareness towards engagement or enquiry.',deliverables:'Campaign visual direction · Social post series · Promotional banner or story layouts · Caption and message prompts · Reusable creative template direction'}
+ };
+ const projectModal=document.getElementById('project-modal');
+ const projectDialog=projectModal&&projectModal.querySelector('.project-dialog');
+ let lastProjectTrigger=null;
+ function closeProjectModal(){
+   if(!projectModal||!projectModal.classList.contains('open')) return;
+   projectModal.classList.remove('open');projectModal.setAttribute('aria-hidden','true');
+   document.body.style.overflow='';if(lastProjectTrigger)lastProjectTrigger.focus();
+ }
+ function openProjectModal(key,trigger){
+   const data=projectDetails[key];if(!data||!projectModal)return;
+   lastProjectTrigger=trigger;
+   document.getElementById('project-modal-kicker').textContent=data.kicker;
+   document.getElementById('project-modal-title').textContent=data.title;
+   document.getElementById('project-modal-summary').textContent=data.summary;
+   document.getElementById('project-objective').textContent=data.objective;
+   document.getElementById('project-direction').textContent=data.direction;
+   document.getElementById('project-impact').textContent=data.impact;
+   document.getElementById('project-deliverables').textContent=data.deliverables;
+   const list=document.getElementById('project-elements');list.replaceChildren();
+   data.elements.forEach(function(item){const li=document.createElement('li');li.textContent=item;list.appendChild(li);});
+   projectModal.classList.add('open');projectModal.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';projectDialog.focus();
+ }
+ document.querySelectorAll('[data-project]').forEach(function(card){
+   card.addEventListener('click',function(){openProjectModal(card.dataset.project,card);});
+   card.addEventListener('keydown',function(event){if(event.key==='Enter'||event.key===' '){event.preventDefault();openProjectModal(card.dataset.project,card);}});
+ });
+ if(projectModal){
+   projectModal.querySelectorAll('[data-modal-close]').forEach(function(el){el.addEventListener('click',closeProjectModal);});
+   document.addEventListener('keydown',function(event){if(event.key==='Escape')closeProjectModal();});
+ }
+
  document.querySelectorAll('.filter').forEach(function(btn){
    btn.addEventListener('click',function(){
      document.querySelectorAll('.filter').forEach(function(b){b.classList.remove('active');});
